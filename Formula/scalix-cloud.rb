@@ -3,14 +3,16 @@
 
 # Scalix Cloud CLI — the platform CLI for Scalix Cloud (scalix.world).
 # Prebuilt binaries from the public distribution repo; source lives in the
-# private platform monorepo. Version tracks the npm `scalix-cloud` package.
+# private platform monorepo. Version tracks the npm `scalix-cloud` package:
+# bump the tag in BASE (the version stanza is deliberately absent — Homebrew
+# scans 1.6.1 from the release url, and an explicit stanza here is flagged as
+# redundant by `brew audit --new`).
 class ScalixCloud < Formula
   desc "CLI for Scalix Cloud — database, functions, AI, storage, one API key"
   homepage "https://scalix.world"
-  version "1.6.1"
   license "BUSL-1.1"
 
-  BASE = "https://github.com/scalixworld/scalix-cloud-cli/releases/download/v#{version}"
+  BASE = "https://github.com/scalixworld/scalix-cloud-cli/releases/download/v1.6.1"
 
   on_macos do
     on_arm do
