@@ -10,4 +10,17 @@ jobs:
         run: |
           eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           brew install scalixworld/tap/scalix-cloud
-          scalix-cloud --version | grep -F "1.3.4"
+          # Derive the expected version from the installed formula instead of a
+          # hardcoded string: the stale `grep -F "1.3.4"` turned every run red
+          # from the 1.3.5 bump onward (install succeeded, the check failed).
+          expected="$(brew info --json=v2 --formula scalixworld/tap/scalix-cloud | jq -r '.formulae[0].versions.stable')"
+          echo "Expected version: ${expected}"
+          scalix-cloud --version | grep -F "${expected}"
+
+      - name: Install scalix (Scalix Coder CLI) via Linuxbrew
+        run: |
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          brew install scalixworld/tap/scalix
+          expected="$(brew info --json=v2 --formula scalixworld/tap/scalix | jq -r '.formulae[0].versions.stable')"
+          echo "Expected version: ${expected}"
+          scalix --version 2>&1 | grep -F "${expected}"
