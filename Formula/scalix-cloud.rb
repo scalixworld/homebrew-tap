@@ -12,27 +12,27 @@ class ScalixCloud < Formula
   homepage "https://scalix.world"
   license "BUSL-1.1"
 
-  BASE = "https://github.com/scalixworld/scalix-cloud-cli/releases/download/v1.6.1"
+  BASE = "https://github.com/scalixworld/scalix-cloud-cli/releases/download/v1.6.4"
 
   on_macos do
     on_arm do
       url "#{BASE}/scalix-cloud-aarch64-apple-darwin"
-      sha256 "19471df80a39439f9e10a29c3c7c0a1139744a5a14b71f930ec392176143ac73"
+      sha256 "46e5a8e284d0d1677d443f859f4c635b06d50f7a1ffa6d7772c36328444dadbd"
     end
     on_intel do
       url "#{BASE}/scalix-cloud-x86_64-apple-darwin"
-      sha256 "7686204c4647880c4ac6799fc869fc5b918f76d93aac581fa0fc5ad36a6a1856"
+      sha256 "28672579d9e2b434627121f223b7689376b8f8fcb1f784f3f3601aeb4cc4c026"
     end
   end
 
   on_linux do
     on_arm do
       url "#{BASE}/scalix-cloud-aarch64-unknown-linux-gnu"
-      sha256 "26ed9dff24a3c98822f351a2a46a6d6c34589cb0f3a65c46374213b6a2ca944a"
+      sha256 "064961120d6f1484a46c85a7432529c272cc62fd91b99599c3d00b6fa325a462"
     end
     on_intel do
       url "#{BASE}/scalix-cloud-x86_64-unknown-linux-gnu"
-      sha256 "4671e39ace9afcfd322da2c786ff97e915fef4f0e0006351f52de6a9b019624f"
+      sha256 "dd6ce739cb21f494b258afb74fc78855d24a665669367e46c3b4de7818c20da9"
     end
   end
 

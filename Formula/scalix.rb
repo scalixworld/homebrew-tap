@@ -10,8 +10,8 @@
 class Scalix < Formula
   desc "AI-powered coding agent for the terminal"
   homepage "https://scalix.world"
-  url "https://registry.npmjs.org/scalix/-/scalix-1.6.4.tgz"
-  sha256 "66305b11861c68a7e98f8437d755cfea1616cd5f"
+  url "https://registry.npmjs.org/scalix/-/scalix-1.7.3.tgz"
+  sha256 "bd4f0485916677fa30d09bf21fc69953e60486d9dfae0e617444371b7ee68155"
   license "BUSL-1.1"
 
   depends_on "node"

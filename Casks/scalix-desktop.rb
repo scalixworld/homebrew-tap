@@ -1,8 +1,8 @@
 cask "scalix-desktop" do
   arch arm: "arm64"
 
-  version "0.8.0"
-  sha256 "939736724e8f5f460c04b44fd55adfe4edafb8f08678c069effbaf8c469e28f6"
+  version "0.8.1"
+  sha256 "d53c09c63475d76378221b881952115965e24d91d420a4444ac30a91b503e8b1"
 
   url "https://scalix.world/downloads/desktop/Scalix-#{version}-#{arch}.dmg"
   name "Scalix"
